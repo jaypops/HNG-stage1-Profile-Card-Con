@@ -1,0 +1,37 @@
+.about-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.about-section {
+    margin-bottom: 30px;
+}
+
+.about-section:last-child {
+    margin-bottom: 0;
+}
+
+.about-title {
+    color: var(--primary);
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--light-gray);
+}
+
+.about-content {
+    line-height: 1.7;
+    color: var(--gray);
+}
+
+.about-list {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.about-list li {
+    margin-bottom: 8px;
+}
